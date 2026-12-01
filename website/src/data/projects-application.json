@@ -28,8 +28,8 @@
         "platform": "Docker",
         "lead_maintainer": ["https://github.com/tdruez"],
         "notes": "Not applicable"
-c
-       {
+    },
+    {
         "group": "application",
         "name": "vulnerablecode",
         "description": ["VulnerableCode provides a Web UI and API to access a database of known software package vulnerabilities with comprehensive information from upstream and downstream public sources including packages affected by a vulnerability and packages that fix a vulnerability. There is a public VulnerableCode database at: https://public.vulnerablecode.io/ and the project also provides the tools to build your own instance of the database."],
@@ -43,7 +43,7 @@ c
         "platform": "Docker, Debian-based Linux distros, MacOS",
         "lead_maintainer": ["https://github.com/TG1999", "https://github.com/keshav-space"],
         "notes": "Coming soon: https://public2.vulnerablecode.io/."
-       },
+    },
     {
         "group": "application",
         "name": "healthycode",
