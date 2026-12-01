@@ -43,5 +43,20 @@
         "platform": "Docker, Debian-based Linux distros, MacOS",
         "lead_maintainer": ["https://github.com/TG1999", "https://github.com/keshav-space"],
         "notes": "Coming soon: https://public2.vulnerablecode.io/."
+    },
+    {
+        "group": "application",
+        "name": "healthycode",
+        "description": ["Open source project health metrics and scores, built on an open model and open methodology, with open data and open source tools. HealthyCode attempts to tell you how healthy an open source project is, so you can make more informed, data-driven decisions about which packages to adopt, upgrade, or replace."],
+        "repository_url": "https://github.com/aboutcode-org/healthycode",
+        "documentation_url": "https://github.com/aboutcode-org/healthycode/blob/main/README.md",
+        "package_download_url": ["Not applicable"],
+        "service_url": "https://health.purldb.io/api/health/",
+        "languages": "Python",
+        "software_license": "GPL-3.0-or-later",
+        "data_license": "CC-BY-SA-4.0",
+        "platform": "Docker, Debian-based Linux distros",
+        "lead_maintainer": ["https://github.com/keshav-space"],
+        "notes": "Current version supports the npm ecosystem."
     }
 ]
