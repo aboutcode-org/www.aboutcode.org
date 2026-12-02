@@ -13,6 +13,19 @@
     "author": "github-actions[bot]"
   },
   {
+    "repo": "v38.4.0",
+    "repo_slug": "aboutcode-org/scancode.io",
+    "repo_url": "https://github.com/aboutcode-org/scancode.io",
+    "tag": "v38.4.0",
+    "tag_url": "https://github.com/aboutcode-org/scancode.io/releases/tag/v38.4.0",
+    "published_at": "2026-12-01T12:50:23Z",
+    "releases_page_url": "https://github.com/aboutcode-org/scancode.io/releases",
+    "compare_url": "https://github.com/aboutcode-org/scancode.io/compare/v38.4.0...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v0.15.4",
     "repo_slug": "aboutcode-org/python-inspector",
     "repo_url": "https://github.com/aboutcode-org/python-inspector",
@@ -21,19 +34,6 @@
     "published_at": "2026-12-01T05:35:06Z",
     "releases_page_url": "https://github.com/aboutcode-org/python-inspector/releases",
     "compare_url": "https://github.com/aboutcode-org/python-inspector/compare/v0.15.4...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v38.3.2",
-    "repo_slug": "aboutcode-org/scancode.io",
-    "repo_url": "https://github.com/aboutcode-org/scancode.io",
-    "tag": "v38.3.2",
-    "tag_url": "https://github.com/aboutcode-org/scancode.io/releases/tag/v38.3.2",
-    "published_at": "2026-11-25T03:27:15Z",
-    "releases_page_url": "https://github.com/aboutcode-org/scancode.io/releases",
-    "compare_url": "https://github.com/aboutcode-org/scancode.io/compare/v38.3.2...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
