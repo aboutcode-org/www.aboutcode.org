@@ -13,6 +13,19 @@
     "author": "github-actions[bot]"
   },
   {
+    "repo": "v33.0.0",
+    "repo_slug": "aboutcode-org/scancode-toolkit",
+    "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
+    "tag": "v33.0.0",
+    "tag_url": "https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v33.0.0",
+    "published_at": "2026-12-01T15:30:19Z",
+    "releases_page_url": "https://github.com/aboutcode-org/scancode-toolkit/releases",
+    "compare_url": "https://github.com/aboutcode-org/scancode-toolkit/compare/v33.0.0...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v38.4.0",
     "repo_slug": "aboutcode-org/scancode.io",
     "repo_url": "https://github.com/aboutcode-org/scancode.io",
@@ -190,19 +203,6 @@
     "published_at": "2026-03-24T10:25:41Z",
     "releases_page_url": "https://github.com/aboutcode-org/typecode/releases",
     "compare_url": "https://github.com/aboutcode-org/typecode/compare/v30.2.0...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v32.5.0",
-    "repo_slug": "aboutcode-org/scancode-toolkit",
-    "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
-    "tag": "v32.5.0",
-    "tag_url": "https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v32.5.0",
-    "published_at": "2026-01-15T23:39:20Z",
-    "releases_page_url": "https://github.com/aboutcode-org/scancode-toolkit/releases",
-    "compare_url": "https://github.com/aboutcode-org/scancode-toolkit/compare/v32.5.0...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
