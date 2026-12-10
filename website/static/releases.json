@@ -1,13 +1,13 @@
 [
   {
-    "repo": "v1.15.218",
+    "repo": "v1.15.219",
     "repo_slug": "aboutcode-org/purlvalidator-go",
     "repo_url": "https://github.com/aboutcode-org/purlvalidator-go",
-    "tag": "v1.15.218",
-    "tag_url": "https://github.com/aboutcode-org/purlvalidator-go/releases/tag/v1.15.218",
-    "published_at": "2026-12-09T01:30:13Z",
+    "tag": "v1.15.219",
+    "tag_url": "https://github.com/aboutcode-org/purlvalidator-go/releases/tag/v1.15.219",
+    "published_at": "2026-12-10T01:38:08Z",
     "releases_page_url": "https://github.com/aboutcode-org/purlvalidator-go/releases",
-    "compare_url": "https://github.com/aboutcode-org/purlvalidator-go/compare/v1.15.218...main",
+    "compare_url": "https://github.com/aboutcode-org/purlvalidator-go/compare/v1.15.219...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
