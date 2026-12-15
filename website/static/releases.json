@@ -13,6 +13,19 @@
     "author": "github-actions[bot]"
   },
   {
+    "repo": "v0.15.6",
+    "repo_slug": "aboutcode-org/python-inspector",
+    "repo_url": "https://github.com/aboutcode-org/python-inspector",
+    "tag": "v0.15.6",
+    "tag_url": "https://github.com/aboutcode-org/python-inspector/releases/tag/v0.15.6",
+    "published_at": "2026-12-14T13:00:30Z",
+    "releases_page_url": "https://github.com/aboutcode-org/python-inspector/releases",
+    "compare_url": "https://github.com/aboutcode-org/python-inspector/compare/v0.15.6...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v38.5.1",
     "repo_slug": "aboutcode-org/scancode.io",
     "repo_url": "https://github.com/aboutcode-org/scancode.io",
@@ -34,19 +47,6 @@
     "published_at": "2026-12-10T19:59:36Z",
     "releases_page_url": "https://github.com/aboutcode-org/go-inspector/releases",
     "compare_url": "https://github.com/aboutcode-org/go-inspector/compare/v0.6.0...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v0.15.5",
-    "repo_slug": "aboutcode-org/python-inspector",
-    "repo_url": "https://github.com/aboutcode-org/python-inspector",
-    "tag": "v0.15.5",
-    "tag_url": "https://github.com/aboutcode-org/python-inspector/releases/tag/v0.15.5",
-    "published_at": "2026-12-10T09:59:10Z",
-    "releases_page_url": "https://github.com/aboutcode-org/python-inspector/releases",
-    "compare_url": "https://github.com/aboutcode-org/python-inspector/compare/v0.15.5...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
