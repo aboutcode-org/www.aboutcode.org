@@ -1,5 +1,18 @@
 [
   {
+    "repo": "v6.2.0",
+    "repo_slug": "aboutcode-org/dejacode",
+    "repo_url": "https://github.com/aboutcode-org/dejacode",
+    "tag": "v6.2.0",
+    "tag_url": "https://github.com/aboutcode-org/dejacode/releases/tag/v6.2.0",
+    "published_at": "2026-12-16T07:46:47Z",
+    "releases_page_url": "https://github.com/aboutcode-org/dejacode/releases",
+    "compare_url": "https://github.com/aboutcode-org/dejacode/compare/v6.2.0...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v1.15.224",
     "repo_slug": "aboutcode-org/purlvalidator-go",
     "repo_url": "https://github.com/aboutcode-org/purlvalidator-go",
@@ -47,19 +60,6 @@
     "published_at": "2026-12-10T19:59:36Z",
     "releases_page_url": "https://github.com/aboutcode-org/go-inspector/releases",
     "compare_url": "https://github.com/aboutcode-org/go-inspector/compare/v0.6.0...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v6.1.1",
-    "repo_slug": "aboutcode-org/dejacode",
-    "repo_url": "https://github.com/aboutcode-org/dejacode",
-    "tag": "v6.1.1",
-    "tag_url": "https://github.com/aboutcode-org/dejacode/releases/tag/v6.1.1",
-    "published_at": "2026-12-08T12:43:38Z",
-    "releases_page_url": "https://github.com/aboutcode-org/dejacode/releases",
-    "compare_url": "https://github.com/aboutcode-org/dejacode/compare/v6.1.1...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
