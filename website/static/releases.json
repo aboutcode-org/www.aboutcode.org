@@ -1,5 +1,18 @@
 [
   {
+    "repo": "v0.10.1",
+    "repo_slug": "aboutcode-org/nuget-inspector",
+    "repo_url": "https://github.com/aboutcode-org/nuget-inspector",
+    "tag": "v0.10.1",
+    "tag_url": "https://github.com/aboutcode-org/nuget-inspector/releases/tag/v0.10.1",
+    "published_at": "2026-12-17T06:15:32Z",
+    "releases_page_url": "https://github.com/aboutcode-org/nuget-inspector/releases",
+    "compare_url": "https://github.com/aboutcode-org/nuget-inspector/compare/v0.10.1...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "TG1999"
+  },
+  {
     "repo": "v6.2.0",
     "repo_slug": "aboutcode-org/dejacode",
     "repo_url": "https://github.com/aboutcode-org/dejacode",
@@ -180,19 +193,6 @@
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v0.10.0",
-    "repo_slug": "aboutcode-org/nuget-inspector",
-    "repo_url": "https://github.com/aboutcode-org/nuget-inspector",
-    "tag": "v0.10.0",
-    "tag_url": "https://github.com/aboutcode-org/nuget-inspector/releases/tag/v0.10.0",
-    "published_at": "2026-05-07T22:16:53Z",
-    "releases_page_url": "https://github.com/aboutcode-org/nuget-inspector/releases",
-    "compare_url": "https://github.com/aboutcode-org/nuget-inspector/compare/v0.10.0...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "pombredanne"
   },
   {
     "repo": "v32.0.1",
