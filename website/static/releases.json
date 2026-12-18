@@ -1,5 +1,18 @@
 [
   {
+    "repo": "v1.15.226",
+    "repo_slug": "aboutcode-org/purlvalidator-go",
+    "repo_url": "https://github.com/aboutcode-org/purlvalidator-go",
+    "tag": "v1.15.226",
+    "tag_url": "https://github.com/aboutcode-org/purlvalidator-go/releases/tag/v1.15.226",
+    "published_at": "2026-12-18T01:24:35Z",
+    "releases_page_url": "https://github.com/aboutcode-org/purlvalidator-go/releases",
+    "compare_url": "https://github.com/aboutcode-org/purlvalidator-go/compare/v1.15.226...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v0.10.1",
     "repo_slug": "aboutcode-org/nuget-inspector",
     "repo_url": "https://github.com/aboutcode-org/nuget-inspector",
@@ -11,19 +24,6 @@
     "commits_since": 0,
     "prerelease": false,
     "author": "TG1999"
-  },
-  {
-    "repo": "v1.15.225",
-    "repo_slug": "aboutcode-org/purlvalidator-go",
-    "repo_url": "https://github.com/aboutcode-org/purlvalidator-go",
-    "tag": "v1.15.225",
-    "tag_url": "https://github.com/aboutcode-org/purlvalidator-go/releases/tag/v1.15.225",
-    "published_at": "2026-12-17T01:28:56Z",
-    "releases_page_url": "https://github.com/aboutcode-org/purlvalidator-go/releases",
-    "compare_url": "https://github.com/aboutcode-org/purlvalidator-go/compare/v1.15.225...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
   },
   {
     "repo": "v6.2.0",
