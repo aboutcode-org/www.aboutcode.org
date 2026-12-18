@@ -13,6 +13,19 @@
     "author": "github-actions[bot]"
   },
   {
+    "repo": "v31.0.0",
+    "repo_slug": "aboutcode-org/typecode",
+    "repo_url": "https://github.com/aboutcode-org/typecode",
+    "tag": "v31.0.0",
+    "tag_url": "https://github.com/aboutcode-org/typecode/releases/tag/v31.0.0",
+    "published_at": "2026-12-17T11:56:29Z",
+    "releases_page_url": "https://github.com/aboutcode-org/typecode/releases",
+    "compare_url": "https://github.com/aboutcode-org/typecode/compare/v31.0.0...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v0.10.1",
     "repo_slug": "aboutcode-org/nuget-inspector",
     "repo_url": "https://github.com/aboutcode-org/nuget-inspector",
@@ -203,19 +216,6 @@
     "published_at": "2026-05-01T16:39:54Z",
     "releases_page_url": "https://github.com/aboutcode-org/univers/releases",
     "compare_url": "https://github.com/aboutcode-org/univers/compare/v32.0.1...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v30.2.0",
-    "repo_slug": "aboutcode-org/typecode",
-    "repo_url": "https://github.com/aboutcode-org/typecode",
-    "tag": "v30.2.0",
-    "tag_url": "https://github.com/aboutcode-org/typecode/releases/tag/v30.2.0",
-    "published_at": "2026-03-24T10:25:41Z",
-    "releases_page_url": "https://github.com/aboutcode-org/typecode/releases",
-    "compare_url": "https://github.com/aboutcode-org/typecode/compare/v30.2.0...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
