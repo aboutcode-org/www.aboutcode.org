@@ -13,6 +13,19 @@
     "author": "github-actions[bot]"
   },
   {
+    "repo": "v38.6.2",
+    "repo_slug": "aboutcode-org/scancode.io",
+    "repo_url": "https://github.com/aboutcode-org/scancode.io",
+    "tag": "v38.6.2",
+    "tag_url": "https://github.com/aboutcode-org/scancode.io/releases/tag/v38.6.2",
+    "published_at": "2026-12-22T06:03:48Z",
+    "releases_page_url": "https://github.com/aboutcode-org/scancode.io/releases",
+    "compare_url": "https://github.com/aboutcode-org/scancode.io/compare/v38.6.2...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v0.7.0",
     "repo_slug": "aboutcode-org/go-inspector",
     "repo_url": "https://github.com/aboutcode-org/go-inspector",
@@ -47,19 +60,6 @@
     "published_at": "2026-12-22T01:36:29Z",
     "releases_page_url": "https://github.com/aboutcode-org/purlvalidator-go/releases",
     "compare_url": "https://github.com/aboutcode-org/purlvalidator-go/compare/v1.15.229...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v38.6.1",
-    "repo_slug": "aboutcode-org/scancode.io",
-    "repo_url": "https://github.com/aboutcode-org/scancode.io",
-    "tag": "v38.6.1",
-    "tag_url": "https://github.com/aboutcode-org/scancode.io/releases/tag/v38.6.1",
-    "published_at": "2026-12-18T12:50:03Z",
-    "releases_page_url": "https://github.com/aboutcode-org/scancode.io/releases",
-    "compare_url": "https://github.com/aboutcode-org/scancode.io/compare/v38.6.1...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
