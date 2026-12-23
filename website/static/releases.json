@@ -13,6 +13,19 @@
     "author": "github-actions[bot]"
   },
   {
+    "repo": "v40.4.0",
+    "repo_slug": "aboutcode-org/vulnerablecode",
+    "repo_url": "https://github.com/aboutcode-org/vulnerablecode",
+    "tag": "v40.4.0",
+    "tag_url": "https://github.com/aboutcode-org/vulnerablecode/releases/tag/v40.4.0",
+    "published_at": "2026-12-22T11:10:46Z",
+    "releases_page_url": "https://github.com/aboutcode-org/vulnerablecode/releases",
+    "compare_url": "https://github.com/aboutcode-org/vulnerablecode/compare/v40.4.0...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v6.2.1",
     "repo_slug": "aboutcode-org/dejacode",
     "repo_url": "https://github.com/aboutcode-org/dejacode",
@@ -99,19 +112,6 @@
     "published_at": "2026-12-14T13:00:30Z",
     "releases_page_url": "https://github.com/aboutcode-org/python-inspector/releases",
     "compare_url": "https://github.com/aboutcode-org/python-inspector/compare/v0.15.6...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v40.3.0",
-    "repo_slug": "aboutcode-org/vulnerablecode",
-    "repo_url": "https://github.com/aboutcode-org/vulnerablecode",
-    "tag": "v40.3.0",
-    "tag_url": "https://github.com/aboutcode-org/vulnerablecode/releases/tag/v40.3.0",
-    "published_at": "2026-12-07T18:23:01Z",
-    "releases_page_url": "https://github.com/aboutcode-org/vulnerablecode/releases",
-    "compare_url": "https://github.com/aboutcode-org/vulnerablecode/compare/v40.3.0...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
